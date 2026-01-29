@@ -1,60 +1,120 @@
-##Task-1
-You went to the supermarket to buy some oranges and apples. Calculate how much money the shopkeeper will return.
+# Project Tasks
 
-Input:
-The first line of the input is the taka you have. The second line is the cost of 1 kg of oranges and 1 kg of apples.
+This README documents four basic programming tasks, including problem descriptions, input/output formats, sample inputs, and expected outputs.
 
-Output:
-Print the result.
+---
 
-Sample Input:
+## Task 1: Calculate Returned Money
+
+You went to a supermarket to buy **1 kg of oranges** and **1 kg of apples**. Calculate how much money the shopkeeper will return.
+
+### Input
+
+* The first line contains the amount of money you have (in taka).
+* The second line contains the total cost of 1 kg of oranges and 1 kg of apples.
+
+### Output
+
+* Print the amount of money returned.
+
+### Sample Input
+
+```
 1000
 700
+```
 
-Sample Output:
+### Sample Output
+
+```
 300
+```
 
 ---
 
-##Task-2
-Write a program to calculate the average marks of Mathematics, Biology, Chemistry, Physics, and Bangla of a student.
+## Task 2: Average Marks Calculation
 
-Input:
-The first line of the input is the marks of the five subjects mentioned above, respectively.
+Write a program to calculate the average marks of the following five subjects:
 
-Output:
-Print the result in 2 decimal places.
+* Mathematics
+* Biology
+* Chemistry
+* Physics
+* Bangla
 
-Sample Input:
+### Input
+
+* The first line contains the marks of the five subjects in the order listed above.
+
+### Output
+
+* Print the average marks rounded to **2 decimal places**.
+
+### Sample Input
+
+```
 75.25, 65, 80, 35.45, 99.50
+```
 
-Sample Output:
+### Sample Output
+
+```
 71.04
+```
 
 ---
 
-##Task-3
-You task is to divide the given number by 5 and show the remainder as the output.
+## Task 3: Remainder After Division
 
-Input:
-The first line of the input contains the number.
+Your task is to divide a given number by **5** and print the remainder.
 
-Output:
-Print the remainder.
+### Input
 
-Sample Input:
+* The first line contains an integer number.
+
+### Output
+
+* Print the remainder after dividing the number by 5.
+
+### Sample Input
+
+```
 119
+```
 
-Sample Output:
+### Sample Output
+
+```
 4
+```
 
 ---
 
-Task-4
-What will be the result of the following codes:
+## Task 4: JavaScript `isNaN()` Explanation
 
-var a = isNaN(‘11’);
+Consider the following JavaScript code snippets:
 
-var a = isNaN(2-10);
+```javascript
+var a = isNaN('11');
+var a = isNaN(2 - 10);
+```
 
-Explain your answers.
+### Explanation
+
+1. **`isNaN('11')`**
+
+   * `'11'` is a string, but JavaScript can convert it into a number.
+   * Since `11` is a valid number, `isNaN('11')` returns **false**.
+
+2. **`isNaN(2 - 10)`**
+
+   * `2 - 10` results in `-8`.
+   * `-8` is a valid number, so `isNaN(2 - 10)` also returns **false**.
+
+### Final Result
+
+Both statements will return:
+
+```
+false
+```
