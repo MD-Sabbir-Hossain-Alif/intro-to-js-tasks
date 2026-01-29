@@ -1,6 +1,9 @@
-# Project Tasks
+# Intro to JavaScript Tasks
 
-This README documents four basic programming tasks, including problem descriptions, input/output formats, sample inputs, and expected outputs.
+This repository contains a set of basic JavaScript practice tasks. Each task includes a clear problem description, input/output format, sample input-output, and explanations where necessary.
+
+🔗 **Solution File:**
+[https://github.com/MD-Sabbir-Hossain-Alif/intro-to-js-tasks/blob/main/Solution.js](https://github.com/MD-Sabbir-Hossain-Alif/intro-to-js-tasks/blob/main/Solution.js)
 
 ---
 
@@ -66,7 +69,7 @@ Write a program to calculate the average marks of the following five subjects:
 
 ## Task 3: Remainder After Division
 
-Your task is to divide a given number by **5** and print the remainder.
+Divide the given number by **5** and print the remainder.
 
 ### Input
 
@@ -74,7 +77,7 @@ Your task is to divide a given number by **5** and print the remainder.
 
 ### Output
 
-* Print the remainder after dividing the number by 5.
+* Print the remainder.
 
 ### Sample Input
 
@@ -103,7 +106,7 @@ var a = isNaN(2 - 10);
 
 1. **`isNaN('11')`**
 
-   * `'11'` is a string, but JavaScript can convert it into a number.
+   * `'11'` is a string, but JavaScript converts it to a number.
    * Since `11` is a valid number, `isNaN('11')` returns **false**.
 
 2. **`isNaN(2 - 10)`**
@@ -111,10 +114,14 @@ var a = isNaN(2 - 10);
    * `2 - 10` results in `-8`.
    * `-8` is a valid number, so `isNaN(2 - 10)` also returns **false**.
 
-### Final Result
-
-Both statements will return:
+### Result
 
 ```
 false
 ```
+
+---
+
+## Author
+
+**MD Sabbir Hossain Alif**
